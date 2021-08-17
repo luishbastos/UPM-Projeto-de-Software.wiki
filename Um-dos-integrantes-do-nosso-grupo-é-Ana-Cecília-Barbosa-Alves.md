@@ -1,0 +1,4 @@
+- Atualmente, curso o quarto semestre de Ciência da Computação na UPM;
+- Realizo estagio em desenvolvimento mobile(nativo e híbrido) - na empresa Concrete Solutions;
+- Conheço as linguagens de programação Python, Kotlin, Dart, C++, C;
+- Tenho interesse principalmente pelas áreas de Desenvolvimento mobile e computação na nuvem.
