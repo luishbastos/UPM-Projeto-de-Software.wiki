@@ -1,5 +1,15 @@
 *SEJA BEM VINDO AO REPOSITÓRIO DOS MELHORES ALUNOS DA UPM*
-O primeiro integrante do nosso grupo é o *Luis Henrique Bastos Tamura*
+O primeiro integrante do nosso grupo é o *Vitor Sant'Ana Navarro*
+ - Cursando o quarto semestre de *Ciência da Computação*
+ - Participando de um bootcamp da Digital Innovation One em parceria com o Santander 
+ - Fiz o bootcamp full stack dev Le Wagon
+ - Tenho conhecimento em:
+       Java, Ruby (Ruby on rails), Python, HTML, Javascript (react), Css, C++, C, etc.
+ - Me interesso por *Desenvolvimento full stack, do banco de dados até a criação da interface e estrutura de dados*
+ 
+***
+
+Temos também o *Luis Henrique Bastos Tamura*
  - Cursando o quarto semestre de *Ciência da Computação*
  - Atualmente estagiando como desenvolvedor na empresa Solers Consultoria LTDA 
  - Técnico em Hardware e manutenção de computadores
