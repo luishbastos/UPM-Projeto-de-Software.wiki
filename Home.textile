@@ -17,8 +17,10 @@ Temos também o *Luis Henrique Bastos Tamura*
  - Me interesso muito na área de *Ciência de Dados, Automação, Inteligência Artificial e Desenvolvimento Web*
  
 ***
-A última integrante do nosso grupo é a *Anna Beatriz Santos Custódio*
+A última e mais importante é a *Anna Beatriz Santos Custódio*
 - Cursando o quarto semestre de *Ciência da Computação*
-- Estagiária no Banco Santander
-- Programa em *Javascript, CSS, C++, Python, R e Java*
-- Me interesso muito por *Banco de dados, programação voltada para bots financeiros*
+- Estagiando na área de Segurança de Aplicações no Banco Santander Brasil
+- Técnica em Tecnologia da Informação 
+- Tenho experiência em:
+        *Javascript, C++, C, C#, Python, .NET, HTML, CSS, Java, etc.*
+- Tenho interesse em Segurança da Informação e Inteligência Artificial. 
