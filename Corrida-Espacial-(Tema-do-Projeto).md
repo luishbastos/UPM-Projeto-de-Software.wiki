@@ -2,5 +2,17 @@
 
 **IMAGINE PODER PERCORRER TODO O ESPAÇO POR UM PREÇO PEQUENO, É ISSO QUE A CORRIDA ESPACIAL FAZ POR VOCÊ!!!!**
 
-Em apenas alguns toques, a nave espacial mais próxima te levará para onde você quiser
-O primeiro passo para adentrar este mundo de maravilhas é baixar o nosso aplicativo em qualquer smartphone, realizar o cadastro e curtir toda a galáxia,
+Em apenas alguns toques, a nave espacial mais próxima te levará para onde você quiser!!!
+
+**Já pensou em ir a um encontro da forma mais estilosa? Ou impressionar o seu chefe ao realizar uma apresentação no espaço? Em nunca mais atrasar para conhecer os país do seu amor? Então nosso serviço é para você, que precisa chegar rápido e confortavelmente a qualquer lugar.**
+
+O primeiro passo para adentrar este universo de maravilhas é baixar o nosso aplicativo em qualquer smartphone, realizar o cadastro e curtir toda a galáxia.
+
+**Temos as melhores naves espaciais e os melhores pilotos de toda a via láctea.**
+
+Nosso serviço se categoriza por facilitar:
+* A busca, agendamento e seleção de uma corrida espacial
+* O acompanhamento do estado da corrida, com uma trajetória traçada do lugar de início ao destino
+* A padronização do serviço, prezando pela excelência no treinamento de nossos motoristas.
+* A avaliação tanto da nave espacial como do piloto da nave é crucial em nosso sistema
+
