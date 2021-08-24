@@ -17,4 +17,8 @@ Temos também o *Luis Henrique Bastos Tamura*
  - Me interesso muito na área de *Ciência de Dados, Automação, Inteligência Artificial e Desenvolvimento Web*
  
 ***
-Um dos integrantes do nosso grupo é Ana Cecília Barbosa Alves
+A última integrante do nosso grupo é a *Anna Beatriz Santos Custódio*
+- Cursando o quarto semestre de *Ciência da Computação*
+- Estagiária no Banco Santander
+- Programa em *Javascript, CSS, C++, Python, R e Java*
+- Me interesso muito por *Banco de dados, programação voltada para bots financeiros*
