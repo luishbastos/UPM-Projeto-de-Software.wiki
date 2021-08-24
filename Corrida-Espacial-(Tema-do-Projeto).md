@@ -4,7 +4,7 @@
 
 Em apenas alguns toques, a nave espacial mais próxima te levará para onde você quiser!!!
 
-**Já pensou em ir a um encontro da forma mais estilosa? Ou impressionar o seu chefe ao realizar uma apresentação no espaço? Em nunca mais atrasar para conhecer os país do seu amor? Então nosso serviço é para você, que precisa chegar rápido e confortavelmente a qualquer lugar.**
+**Já pensou em ir a um encontro da forma mais estilosa? Ou impressionar o seu chefe ao realizar uma apresentação no espaço? Em nunca mais atrasar para conhecer os pais do seu amor? Então nosso serviço é para você, que precisa chegar rápido e confortavelmente a qualquer lugar.**
 
 O primeiro passo para adentrar este universo de maravilhas é baixar o nosso aplicativo em qualquer smartphone, realizar o cadastro e curtir toda a galáxia.
 
