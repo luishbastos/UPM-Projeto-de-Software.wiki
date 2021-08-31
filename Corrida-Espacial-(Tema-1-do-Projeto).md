@@ -6,7 +6,7 @@ Em apenas alguns toques, a nave espacial mais próxima te levará para onde voc�
 
 **Já pensou em ir a um encontro da forma mais estilosa? Ou impressionar o seu chefe ao realizar uma apresentação no espaço? Em nunca mais atrasar para conhecer os pais do seu amor? Então nosso serviço é para você, que precisa chegar rápido e confortavelmente a qualquer lugar.**
 
-O primeiro passo para adentrar este universo de maravilhas é acessar nosso site ou ligar para os nossos atendentes, realizar o cadastro e curtir toda a galáxia.
+O primeiro passo para adentrar este universo de maravilhas é acessar nosso aplicativo, realizar o cadastro e curtir toda a galáxia.
 
 **Temos as melhores naves espaciais e os melhores pilotos de toda a via láctea.**
 
