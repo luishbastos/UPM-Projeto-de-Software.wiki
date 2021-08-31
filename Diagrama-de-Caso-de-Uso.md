@@ -1,1 +1,1 @@
-![](https://prnt.sc/1qwl5i1)
+[https://prnt.sc/1qwl5i1](Diagrama de Caso de Uso)
