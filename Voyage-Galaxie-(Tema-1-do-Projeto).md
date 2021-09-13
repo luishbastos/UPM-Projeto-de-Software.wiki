@@ -19,4 +19,5 @@ Nosso serviço se categoriza por facilitar:
 
 
 Link do vídeo do projeto: https://youtu.be/2thg6rjXgs8
-Link do Protótipo do projeto: shorturl.at/cfhT5
+
+Link do Protótipo do projeto: https://shorturl.at/cfhT5
