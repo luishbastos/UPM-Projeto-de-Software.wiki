@@ -20,4 +20,4 @@ Nosso serviço se categoriza por facilitar:
 
 Link do vídeo do projeto: https://youtu.be/2thg6rjXgs8
 
-Link do Protótipo do projeto: https://shorturl.at/cfhT5
+Link do Protótipo do projeto: https://www.figma.com/proto/u8hgHbArPvGayooJ2kbhHO/voyage-galaxie?node-id=2198%3A2735&scaling=scale-down&page-id=2187%3A5610&starting-point-node-id=2189%3A1901
