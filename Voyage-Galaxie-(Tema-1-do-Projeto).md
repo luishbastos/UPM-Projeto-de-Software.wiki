@@ -16,5 +16,7 @@ Nosso serviço se categoriza por facilitar:
 * A padronização do serviço, prezando pela excelência no treinamento de nossos motoristas.
 * A avaliação tanto da nave espacial como do piloto da nave é crucial em nosso sistema
 
-Link do vídeo do projeto: https://youtu.be/2thg6rjXgs8
 
+
+Link do vídeo do projeto: https://youtu.be/2thg6rjXgs8
+Link do Protótipo do projeto: shorturl.at/cfhT5
