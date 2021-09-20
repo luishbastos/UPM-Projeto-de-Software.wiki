@@ -1,1 +1,1 @@
-[https://prnt.sc/1qwl5i1](Diagrama de Caso de Uso)
+[https://prnt.sc/1szqj2q](Diagrama de Caso de Uso)
