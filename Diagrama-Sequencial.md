@@ -3,4 +3,4 @@
 
 Segunda entrega:
 ![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial01.jpg)
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial02.png)
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial02.jpg)
