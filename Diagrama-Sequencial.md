@@ -8,4 +8,5 @@ Segunda entrega:
 Cliente Solicita Corrida
 ![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Cliente_Solicita_Corrida_Detalhada.jpg)
 
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial02.jpg)
+Motorista Registra no Sistema
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Motorista_Registra_Sistema.jpg)
