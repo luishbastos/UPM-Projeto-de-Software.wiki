@@ -4,5 +4,5 @@ Primeira Entrega:
 ![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Motorista%20Realiza%20Cadastro.jpg)
 
 Segunda entrega:
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial01.jpg)
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Cliente_Solicita_Corrida_Detalhada.jpg)
 ![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial02.jpg)
