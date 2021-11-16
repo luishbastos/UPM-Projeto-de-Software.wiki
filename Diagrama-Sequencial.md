@@ -1,5 +1,5 @@
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/imagem_2021-10-19_211232.png)
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/imagem_2021-10-19_211323.png)
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Cliente%20Solicita%20Corrida.jpg)
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Motorista%20Realiza%20Cadastro.jpg)
 
 Segunda entrega:
 ![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Sequencial01.jpg)
