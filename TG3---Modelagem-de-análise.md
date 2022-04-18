@@ -8,4 +8,4 @@
 ![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Cliente%20solicita%20corrida.jpg)
 
 ## Caso de uso: Motorista Registra no Sistema
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Motorista_Registra_Sistema_V2.jpg)
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/Motorista%20registro.jpg)
