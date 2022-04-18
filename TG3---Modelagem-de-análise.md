@@ -1,5 +1,5 @@
 # Diagrama de classe
-![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/DiagramaDeClasse2.jpg)
+![](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/DiagramaDeClasseFinal.jpg)
 
 ## Especificação caso de uso
 [Documentação caso de uso](https://github.com/luishbastos/UPM-Projeto-de-Software/blob/main/EspecificacaoCasoDeUso.pdf)
